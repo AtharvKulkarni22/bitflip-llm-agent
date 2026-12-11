@@ -1,0 +1,242 @@
+[
+ {
+  "n_bits": 1,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 2,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 2,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 2,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 2,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 2,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 2,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 2,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 2,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 2,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 2,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 4,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 4,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 4,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 4,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 4,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 4,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 4,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 4,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 4,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 4,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 8,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 8,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 8,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 8,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 8,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 8,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 8,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 8,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 8,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 8,
+  "component": "attention_full",
+  "bit": "exp_msb",
+  "seed": 9
+ }
+]

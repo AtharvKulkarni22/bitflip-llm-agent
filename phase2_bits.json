@@ -1,0 +1,26 @@
+[
+ {
+  "n_bits": 100000,
+  "component": "attention_linear",
+  "bit": "exp_bit:10",
+  "seed": 0
+ },
+ {
+  "n_bits": 100000,
+  "component": "attention_linear",
+  "bit": "exp_bit:10",
+  "seed": 1
+ },
+ {
+  "n_bits": 100000,
+  "component": "attention_linear",
+  "bit": "exp_bit:10",
+  "seed": 2
+ },
+ {
+  "n_bits": 100000,
+  "component": "attention_linear",
+  "bit": "exp_bit:10",
+  "seed": 3
+ }
+]

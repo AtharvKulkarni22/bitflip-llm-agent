@@ -1,0 +1,3842 @@
+[
+ {
+  "n_bits": 1,
+  "component": "attention@0-0",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@0-0",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@0-0",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@0-0",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@0-0",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@0-0",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@0-0",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@0-0",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@0-0",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@0-0",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@1-1",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@1-1",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@1-1",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@1-1",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@1-1",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@1-1",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@1-1",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@1-1",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@1-1",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@1-1",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@2-2",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@2-2",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@2-2",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@2-2",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@2-2",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@2-2",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@2-2",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@2-2",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@2-2",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@2-2",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@3-3",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@3-3",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@3-3",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@3-3",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@3-3",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@3-3",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@3-3",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@3-3",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@3-3",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@3-3",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@4-4",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@4-4",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@4-4",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@4-4",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@4-4",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@4-4",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@4-4",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@4-4",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@4-4",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@4-4",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@5-5",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@5-5",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@5-5",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@5-5",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@5-5",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@5-5",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@5-5",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@5-5",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@5-5",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@5-5",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@6-6",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@6-6",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@6-6",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@6-6",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@6-6",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@6-6",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@6-6",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@6-6",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@6-6",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@6-6",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@7-7",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@7-7",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@7-7",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@7-7",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@7-7",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@7-7",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@7-7",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@7-7",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@7-7",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@7-7",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@8-8",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@8-8",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@8-8",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@8-8",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@8-8",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@8-8",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@8-8",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@8-8",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@8-8",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@8-8",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@9-9",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@9-9",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@9-9",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@9-9",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@9-9",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@9-9",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@9-9",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@9-9",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@9-9",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@9-9",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@10-10",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@10-10",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@10-10",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@10-10",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@10-10",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@10-10",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@10-10",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@10-10",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@10-10",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@10-10",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@11-11",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@11-11",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@11-11",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@11-11",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@11-11",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@11-11",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@11-11",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@11-11",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@11-11",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@11-11",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@12-12",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@12-12",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@12-12",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@12-12",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@12-12",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@12-12",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@12-12",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@12-12",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@12-12",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@12-12",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@13-13",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@13-13",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@13-13",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@13-13",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@13-13",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@13-13",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@13-13",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@13-13",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@13-13",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@13-13",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@14-14",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@14-14",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@14-14",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@14-14",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@14-14",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@14-14",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@14-14",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@14-14",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@14-14",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@14-14",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@15-15",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@15-15",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@15-15",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@15-15",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@15-15",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@15-15",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@15-15",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@15-15",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@15-15",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@15-15",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@16-16",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@16-16",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@16-16",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@16-16",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@16-16",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@16-16",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@16-16",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@16-16",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@16-16",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@16-16",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@17-17",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@17-17",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@17-17",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@17-17",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@17-17",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@17-17",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@17-17",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@17-17",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@17-17",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@17-17",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@18-18",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@18-18",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@18-18",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@18-18",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@18-18",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@18-18",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@18-18",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@18-18",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@18-18",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@18-18",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@19-19",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@19-19",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@19-19",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@19-19",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@19-19",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@19-19",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@19-19",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@19-19",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@19-19",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@19-19",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@20-20",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@20-20",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@20-20",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@20-20",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@20-20",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@20-20",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@20-20",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@20-20",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@20-20",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@20-20",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@21-21",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@21-21",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@21-21",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@21-21",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@21-21",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@21-21",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@21-21",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@21-21",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@21-21",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@21-21",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@22-22",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@22-22",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@22-22",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@22-22",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@22-22",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@22-22",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@22-22",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@22-22",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@22-22",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@22-22",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@23-23",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@23-23",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@23-23",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@23-23",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@23-23",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@23-23",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@23-23",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@23-23",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@23-23",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@23-23",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@24-24",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@24-24",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@24-24",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@24-24",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@24-24",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@24-24",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@24-24",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@24-24",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@24-24",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@24-24",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@25-25",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@25-25",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@25-25",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@25-25",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@25-25",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@25-25",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@25-25",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@25-25",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@25-25",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@25-25",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@26-26",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@26-26",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@26-26",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@26-26",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@26-26",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@26-26",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@26-26",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@26-26",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@26-26",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@26-26",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@27-27",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@27-27",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@27-27",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@27-27",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@27-27",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@27-27",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@27-27",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@27-27",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@27-27",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@27-27",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@28-28",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@28-28",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@28-28",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@28-28",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@28-28",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@28-28",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@28-28",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@28-28",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@28-28",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@28-28",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@29-29",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@29-29",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@29-29",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@29-29",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@29-29",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@29-29",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@29-29",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@29-29",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@29-29",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@29-29",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@30-30",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@30-30",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@30-30",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@30-30",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@30-30",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@30-30",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@30-30",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@30-30",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@30-30",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@30-30",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@31-31",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@31-31",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@31-31",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@31-31",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@31-31",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@31-31",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@31-31",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@31-31",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@31-31",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "attention@31-31",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@0-0",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@0-0",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@0-0",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@0-0",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@0-0",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@0-0",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@0-0",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@0-0",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@0-0",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@0-0",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@1-1",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@1-1",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@1-1",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@1-1",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@1-1",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@1-1",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@1-1",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@1-1",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@1-1",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@1-1",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@2-2",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@2-2",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@2-2",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@2-2",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@2-2",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@2-2",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@2-2",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@2-2",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@2-2",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@2-2",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@3-3",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@3-3",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@3-3",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@3-3",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@3-3",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@3-3",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@3-3",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@3-3",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@3-3",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@3-3",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@4-4",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@4-4",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@4-4",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@4-4",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@4-4",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@4-4",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@4-4",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@4-4",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@4-4",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@4-4",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@5-5",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@5-5",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@5-5",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@5-5",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@5-5",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@5-5",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@5-5",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@5-5",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@5-5",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@5-5",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@6-6",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@6-6",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@6-6",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@6-6",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@6-6",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@6-6",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@6-6",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@6-6",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@6-6",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@6-6",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@7-7",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@7-7",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@7-7",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@7-7",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@7-7",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@7-7",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@7-7",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@7-7",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@7-7",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@7-7",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@8-8",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@8-8",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@8-8",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@8-8",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@8-8",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@8-8",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@8-8",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@8-8",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@8-8",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@8-8",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@9-9",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@9-9",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@9-9",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@9-9",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@9-9",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@9-9",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@9-9",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@9-9",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@9-9",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@9-9",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@10-10",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@10-10",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@10-10",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@10-10",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@10-10",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@10-10",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@10-10",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@10-10",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@10-10",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@10-10",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@11-11",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@11-11",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@11-11",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@11-11",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@11-11",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@11-11",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@11-11",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@11-11",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@11-11",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@11-11",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@12-12",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@12-12",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@12-12",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@12-12",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@12-12",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@12-12",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@12-12",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@12-12",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@12-12",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@12-12",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@13-13",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@13-13",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@13-13",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@13-13",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@13-13",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@13-13",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@13-13",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@13-13",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@13-13",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@13-13",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@14-14",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@14-14",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@14-14",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@14-14",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@14-14",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@14-14",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@14-14",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@14-14",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@14-14",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@14-14",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@15-15",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@15-15",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@15-15",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@15-15",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@15-15",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@15-15",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@15-15",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@15-15",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@15-15",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@15-15",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@16-16",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@16-16",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@16-16",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@16-16",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@16-16",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@16-16",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@16-16",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@16-16",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@16-16",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@16-16",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@17-17",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@17-17",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@17-17",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@17-17",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@17-17",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@17-17",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@17-17",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@17-17",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@17-17",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@17-17",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@18-18",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@18-18",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@18-18",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@18-18",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@18-18",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@18-18",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@18-18",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@18-18",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@18-18",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@18-18",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@19-19",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@19-19",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@19-19",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@19-19",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@19-19",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@19-19",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@19-19",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@19-19",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@19-19",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@19-19",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@20-20",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@20-20",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@20-20",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@20-20",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@20-20",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@20-20",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@20-20",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@20-20",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@20-20",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@20-20",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@21-21",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@21-21",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@21-21",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@21-21",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@21-21",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@21-21",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@21-21",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@21-21",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@21-21",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@21-21",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@22-22",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@22-22",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@22-22",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@22-22",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@22-22",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@22-22",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@22-22",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@22-22",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@22-22",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@22-22",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@23-23",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@23-23",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@23-23",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@23-23",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@23-23",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@23-23",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@23-23",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@23-23",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@23-23",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@23-23",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@24-24",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@24-24",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@24-24",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@24-24",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@24-24",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@24-24",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@24-24",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@24-24",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@24-24",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@24-24",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@25-25",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@25-25",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@25-25",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@25-25",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@25-25",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@25-25",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@25-25",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@25-25",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@25-25",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@25-25",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@26-26",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@26-26",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@26-26",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@26-26",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@26-26",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@26-26",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@26-26",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@26-26",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@26-26",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@26-26",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@27-27",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@27-27",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@27-27",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@27-27",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@27-27",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@27-27",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@27-27",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@27-27",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@27-27",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@27-27",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@28-28",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@28-28",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@28-28",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@28-28",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@28-28",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@28-28",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@28-28",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@28-28",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@28-28",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@28-28",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@29-29",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@29-29",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@29-29",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@29-29",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@29-29",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@29-29",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@29-29",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@29-29",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@29-29",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@29-29",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@30-30",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@30-30",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@30-30",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@30-30",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@30-30",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@30-30",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@30-30",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@30-30",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@30-30",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@30-30",
+  "bit": "exp_msb",
+  "seed": 9
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@31-31",
+  "bit": "exp_msb",
+  "seed": 0
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@31-31",
+  "bit": "exp_msb",
+  "seed": 1
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@31-31",
+  "bit": "exp_msb",
+  "seed": 2
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@31-31",
+  "bit": "exp_msb",
+  "seed": 3
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@31-31",
+  "bit": "exp_msb",
+  "seed": 4
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@31-31",
+  "bit": "exp_msb",
+  "seed": 5
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@31-31",
+  "bit": "exp_msb",
+  "seed": 6
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@31-31",
+  "bit": "exp_msb",
+  "seed": 7
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@31-31",
+  "bit": "exp_msb",
+  "seed": 8
+ },
+ {
+  "n_bits": 1,
+  "component": "mlp@31-31",
+  "bit": "exp_msb",
+  "seed": 9
+ }
+]

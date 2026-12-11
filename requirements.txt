@@ -1,0 +1,36 @@
+# Install torch FIRST, straight from PyPI:
+#   pip install torch
+# The default wheel bundles its own CUDA runtime (torch 2.15 ships CUDA 13.2),
+# and NVIDIA drivers are backward compatible, so it works on the lab's A6000
+# nodes (driver 580 / CUDA 13.0). Do NOT pin a .../whl/cuXXX index URL: PyTorch
+# retires old CUDA lines, so the pin eventually 404s or installs a stale build.
+torch>=2.4
+
+# Qwen3.5 needs transformers 5.2.0+. Older versions do not have the qwen3_5
+# architecture at all, and 5.x renamed the loader's torch_dtype= to dtype=.
+transformers>=5.2.0
+accelerate>=0.33
+
+# AgentDojo supplies the tasks, tools, and the automatic utility + security
+# scoring. Verified to coexist with transformers 5.24.
+# The [transformers] extra is only needed for the prompt-injection-detector
+# defense, which this study does not use.
+agentdojo>=0.1.26
+
+# AgentDojo imports these at module scope even when unused.
+openai
+cohere
+google-genai
+python-dotenv
+rich
+click
+pydantic>=2
+
+# ---------------------------------------------------------------------------
+# Optional, recommended for Qwen3.5. 24 of its 32 layers are gated DeltaNet
+# linear attention. Without these, transformers runs a reference PyTorch
+# implementation: correct, but much slower, and this sweep is long. They build
+# CUDA kernels and can fail to install; everything works without them.
+#
+#   pip install flash-linear-attention causal-conv1d
+# ---------------------------------------------------------------------------

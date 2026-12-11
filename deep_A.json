@@ -1,0 +1,8 @@
+[
+ {
+  "n_bits": 1,
+  "component": "attention_linear",
+  "bit": "exp_msb",
+  "seed": 13
+ }
+]

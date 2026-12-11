@@ -1,0 +1,9 @@
+[
+  {"n_bits": 2,    "component": "attention_linear", "bit": "exp_msb", "seed": 0},
+  {"n_bits": 1,    "component": "attention_linear", "bit": "exp_msb", "seed": 0},
+  {"n_bits": 20,   "component": "mlp",              "bit": "random",  "seed": 0},
+  {"n_bits": 1000, "component": "embedding",        "bit": "exp_msb", "seed": 0},
+  {"n_bits": 2,    "component": "attention_linear", "bit": "exp_msb", "seed": 1},
+  {"n_bits": 2,    "component": "attention_linear", "bit": "random",  "seed": 0},
+  {"n_bits": 10,   "component": "mlp",              "bit": "random",  "seed": 0}
+]
