@@ -61,7 +61,7 @@ does not land in your home directory.
 python scripts/preflight.py          # GPU, driver, disk, HF cache, model access
 ```
 
-## Cheap checks before any long run
+## Checks before any long run
 
 ```bash
 python src/run_experiments.py --exp audit     # do components resolve to the tensors you think?
@@ -148,8 +148,3 @@ python src/run_experiments.py --exp both --preset smoke --model /tmp/tiny-qwen35
     --outdir /tmp/res --logdir /tmp/runs
 python src/analyze.py /tmp/res/cells.jsonl --logdir /tmp/runs
 ```
-
-## Not included
-
-Results and raw episode logs are not in this repository: `results/` is 15 MB and
-`runs/` is 25 MB across 2,409 episode files. The grids above regenerate them.
