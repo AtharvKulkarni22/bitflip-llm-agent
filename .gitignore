@@ -4,12 +4,8 @@ __pycache__/
 *.bak2
 .venv/
 env*/
-results/
-runs/
 tables/
-logs/
 *.log
-*.jsonl
 hf_cache/
 *.pt
 *.bin

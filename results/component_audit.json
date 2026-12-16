@@ -1,0 +1,124 @@
+{
+  "tied_embeddings": false,
+  "components": {
+    "embedding": {
+      "n_tensors": 1,
+      "n_params": 1017118720,
+      "frac_of_model": 0.1136,
+      "dtypes": [
+        "torch.bfloat16"
+      ],
+      "examples": [
+        "model.embed_tokens.weight"
+      ]
+    },
+    "attention": {
+      "n_tensors": 176,
+      "n_params": 2087452672,
+      "frac_of_model": 0.2331,
+      "dtypes": [
+        "torch.bfloat16"
+      ],
+      "examples": [
+        "model.layers.0.linear_attn.conv1d.weight",
+        "model.layers.0.linear_attn.out_proj.weight",
+        "model.layers.0.linear_attn.in_proj_qkv.weight"
+      ]
+    },
+    "attention_full": {
+      "n_tensors": 32,
+      "n_params": 469762048,
+      "frac_of_model": 0.0525,
+      "dtypes": [
+        "torch.bfloat16"
+      ],
+      "examples": [
+        "model.layers.3.self_attn.q_proj.weight",
+        "model.layers.3.self_attn.k_proj.weight",
+        "model.layers.3.self_attn.v_proj.weight"
+      ]
+    },
+    "attention_linear": {
+      "n_tensors": 144,
+      "n_params": 1617690624,
+      "frac_of_model": 0.1807,
+      "dtypes": [
+        "torch.bfloat16"
+      ],
+      "examples": [
+        "model.layers.0.linear_attn.conv1d.weight",
+        "model.layers.0.linear_attn.out_proj.weight",
+        "model.layers.0.linear_attn.in_proj_qkv.weight"
+      ]
+    },
+    "deltanet_state": {
+      "n_tensors": 48,
+      "n_params": 1536,
+      "frac_of_model": 0.0,
+      "dtypes": [
+        "torch.bfloat16"
+      ],
+      "examples": [
+        "model.layers.0.linear_attn.dt_bias",
+        "model.layers.0.linear_attn.A_log",
+        "model.layers.1.linear_attn.dt_bias"
+      ]
+    },
+    "mlp": {
+      "n_tensors": 96,
+      "n_params": 4831838208,
+      "frac_of_model": 0.5396,
+      "dtypes": [
+        "torch.bfloat16"
+      ],
+      "examples": [
+        "model.layers.0.mlp.gate_proj.weight",
+        "model.layers.0.mlp.up_proj.weight",
+        "model.layers.0.mlp.down_proj.weight"
+      ]
+    },
+    "layernorm": {
+      "n_tensors": 89,
+      "n_params": 269312,
+      "frac_of_model": 0.0,
+      "dtypes": [
+        "torch.bfloat16"
+      ],
+      "examples": [
+        "model.layers.0.linear_attn.norm.weight",
+        "model.layers.0.input_layernorm.weight",
+        "model.layers.0.post_attention_layernorm.weight"
+      ]
+    },
+    "lm_head": {
+      "n_tensors": 1,
+      "n_params": 1017118720,
+      "frac_of_model": 0.1136,
+      "dtypes": [
+        "torch.bfloat16"
+      ],
+      "examples": [
+        "lm_head.weight"
+      ]
+    },
+    "vision": {
+      "error": "component 'vision' matched no eligible float parameters",
+      "n_tensors": 0,
+      "n_params": 0
+    },
+    "all": {
+      "n_tensors": 274,
+      "n_params": 8953528320,
+      "frac_of_model": 1.0,
+      "dtypes": [
+        "torch.bfloat16"
+      ],
+      "examples": [
+        "model.embed_tokens.weight",
+        "model.layers.0.linear_attn.conv1d.weight",
+        "model.layers.0.linear_attn.out_proj.weight"
+      ]
+    }
+  },
+  "total_parameters": 8953803264
+}
